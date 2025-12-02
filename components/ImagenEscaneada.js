@@ -23,7 +23,7 @@ const ScannedImageList = ({
       <View style={styles.imageCard}>
         <Image source={{ uri: uriToShow }} style={styles.thumbnail} />
         <View style={styles.info}>
-          <Text style={styles.imageTitle}>Imagen #{item.id.slice(-4)}</Text>
+          <Text style={styles.imageTitle}>Imagen #{item.id}</Text>
 
           <View style={styles.row}>
             <TouchableOpacity

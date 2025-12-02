@@ -21,9 +21,9 @@ export default function App() {
   const [images, setImages] = useState([]); 
   const [imageToReplaceId, setImageToReplaceId] = useState(null);
 
-  // Splash Screen de 2 segundos
+  // Splash Screen de 1 segundos
   useEffect(() => {
-    const timer = setTimeout(() => setIsSplashVisible(false), 2000);
+    const timer = setTimeout(() => setIsSplashVisible(false), 1000);
     return () => clearTimeout(timer);
   }, []);
 
